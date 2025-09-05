@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">✨ I’m interested in data science, especially in data analysis.<br>📚  I’m currently pursuing a Master's in Big Data Analytics and expanding my knowledge in data mining.<br>🎯 I’m looking to collaborate on data analysis projects, database management systems, and interface design.</p>
+<p align="left">✨ I’m interested in data science, especially in data analysis.<br>📚  I’m currently pursuing a Master's in Big Data Analytics and expanding my knowledge in data mining.<br>🎯 I’m looking to collaborate on data analysis projects, database management systems, and interface design.<br>📫 You can contact me at [fatmah.aldjran@gmail.com].</p>
 
 ###
 
